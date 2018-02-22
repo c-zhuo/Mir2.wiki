@@ -10,7 +10,7 @@
 
 * 地图分层，“地面”与“地上”拆开。将玩家处于两层之间，例如下图，左侧是地上、右侧是地面，然后重叠绘制，把人物夹在中间：
 
-    ![bround](https://github.com/chenzhuo1992/Mir2/blob/master/doc-image/1-background.jpg)
+    ![bround](https://github.com/chenzhuo1992/Mir2/blob/master/doc-image/1-background.jpg?raw=true)
 
     这样看似解决了问题，其实引入了2个新的问题：第一个是，玩家有时可能会被“地上”的东西遮挡（例如一棵树），有时又需要能够遮挡“地上”的东西（例如站在这棵树的下方，头部会遮挡住树）。另一个问题是渲染的性能消耗会增加。由于玩家是时刻在变的，“地上”这一层需要频繁重绘。这样做也打破了最初的设计——尽量节约地面大地图的渲染，从而导致canvas的分层更加复杂。
 
