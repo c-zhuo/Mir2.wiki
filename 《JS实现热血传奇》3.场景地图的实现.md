@@ -43,7 +43,7 @@ var $bgBox = PaintBG.add({
         tx: function () {
             return - ((global.pX - 240) % 480) - 320; // 这里的算法不唯一，对480取余才是重点
         },
-        ty:  function () {
+        ty: function () {
             return - ((global.pY - 160) % 320) - 175;
         },
         tw: 480 * 4, // 作为容器，宽高可以省略不写，这里写出是便于理解
