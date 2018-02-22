@@ -18,7 +18,7 @@
 UI.add({
     name: 'buttomUI_button1',
     content: {
-        img: 'button1_hover'
+        img: './button1_hover.png'
     },
     style: {
         opacity: 0 // 宽高、位置不是重点，此处省略
